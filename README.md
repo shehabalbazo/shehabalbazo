@@ -30,12 +30,40 @@ I'm a Computer Engineering student passionate about software development and bui
 
 ## 🛠️ Technologies & Tools
 
+### 💻 Programming Languages
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,flutter" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,firebase,sqlite" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=qt,git,github,vscode,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,js,php" />
+</p>
+
+### 📱 Mobile Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio" />
+</p>
+
+### 🌐 Web Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php" />
+</p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+### ☁️ Backend & Cloud
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=firebase" />
+</p>
+
+### ⚙️ Frameworks & Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=qt,git,github,vscode" />
 </p>
 
 ---
