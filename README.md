@@ -51,13 +51,7 @@ I'm a Computer Engineering student passionate about software development and bui
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-### ☁️ Backend & Cloud
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase" />
 </p>
 
 ### ⚙️ Frameworks & Development Tools
